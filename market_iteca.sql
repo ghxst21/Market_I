@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Jun 05, 2026 at 03:34 AM
+-- Generation Time: Jun 12, 2026 at 07:35 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.1.25
 
@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `market iteca`
+-- Database: `market_iteca`
 --
 
 -- --------------------------------------------------------
@@ -34,6 +34,13 @@ CREATE TABLE `cart` (
   `Quantity` int(11) DEFAULT 1,
   `Added_at` datetime DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `cart`
+--
+
+INSERT INTO `cart` (`Cart_id`, `Buyer_id`, `Product_id`, `Quantity`, `Added_at`) VALUES
+(3, 3, 5, 1, '2026-06-12 18:00:19');
 
 -- --------------------------------------------------------
 
@@ -95,6 +102,18 @@ CREATE TABLE `products` (
   `Created_at` datetime DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+--
+-- Dumping data for table `products`
+--
+
+INSERT INTO `products` (`Product_id`, `Seller_id`, `Category_id`, `Title`, `Description`, `Price`, `Condition_type`, `Stock`, `Status`, `Created_at`) VALUES
+(1, 2, 1, 'iPhone 12 128GB', 'Clean phone, no cracks, battery 90%', 8500.00, 'used', 5, 'active', '2026-06-11 20:28:42'),
+(2, 2, 3, 'Nike Air Max Shoes', 'Size 9, lightly used running shoes', 1200.00, 'used', 8, 'active', '2026-06-11 20:28:42'),
+(3, 2, 4, 'Study Desk Wooden', 'Strong desk suitable for students', 1500.00, 'used', 3, 'active', '2026-06-11 20:28:42'),
+(4, 4, 1, 'Samsung Galaxy S22', 'Brand new sealed device', 11000.00, 'new', 6, 'active', '2026-06-11 20:28:42'),
+(5, 4, 2, 'Barbie playhouse', 'Complete set, unopened box', 900.00, 'new', 10, 'active', '2026-06-11 20:28:42'),
+(6, 4, 5, 'Python Programming Book', 'Beginner to advanced guide', 300.00, 'used', 15, 'active', '2026-06-11 20:28:42');
+
 -- --------------------------------------------------------
 
 --
@@ -126,6 +145,20 @@ CREATE TABLE `users` (
   `Role_id` int(11) NOT NULL,
   `Created_at` datetime DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `users`
+--
+
+INSERT INTO `users` (`User_id`, `Full_name`, `Email`, `Password`, `Phone`, `Address`, `Role_id`, `Created_at`) VALUES
+(1, 'Pheli Makavelu', 'Test01@test.com', '$2y$10$u7GUF19JpofCdqcPFjlFFOaqA6Lzly.TBJiqR4CiD2q374ohQVsB.', '1234567890', '              Edu              ', 3, '2026-06-05 07:12:49'),
+(2, 'Jeff Harlow', 'test02@test.com', '$2y$10$OEO3IotZNCkTvE6UrFZDTeVZ8VWlK0pSl/YyVPIszBmC2TXi7ux7y', '0987654321', '0987654321                            ', 2, '2026-06-05 07:14:07'),
+(3, 'Admin User', 'admin@test.com', '123456', '0810000000', 'Admin Office', 4, '2026-06-11 20:15:41'),
+(4, 'John Dough', 'test03s@test.com', '123456', '0821111111', 'Johannesburg', 3, '2026-06-11 20:15:41'),
+(5, 'Sarah Saharah', 'test04s@test.com', '123456', '0822222222', 'Pretoria', 3, '2026-06-11 20:15:41'),
+(6, 'Mike Angelor', 'test05b@test.com', '123456', '0833333333', 'Soweto', 2, '2026-06-11 20:15:41'),
+(7, 'Lebo Maynly', 'test06b@test.com', '123456', '0844444444', 'Durban', 2, '2026-06-11 20:15:41'),
+(8, 'James Bondage', 'tester01@test.com', '$2y$10$D5dQ0SDUXG27YhHYv6qSjuWJRjEyrcGZ.yqFUwy.KixWAVRKTdi9y', '0987654321', '                            Pretoria', 3, '2026-06-11 20:38:11');
 
 -- --------------------------------------------------------
 
@@ -212,7 +245,7 @@ ALTER TABLE `user_level`
 -- AUTO_INCREMENT for table `cart`
 --
 ALTER TABLE `cart`
-  MODIFY `Cart_id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `Cart_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `categories`
@@ -230,7 +263,7 @@ ALTER TABLE `orders`
 -- AUTO_INCREMENT for table `products`
 --
 ALTER TABLE `products`
-  MODIFY `Product_id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `Product_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT for table `reviews`
@@ -242,7 +275,7 @@ ALTER TABLE `reviews`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `User_id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `User_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT for table `user_level`

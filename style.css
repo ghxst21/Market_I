@@ -1,0 +1,238 @@
+/* ── GLOBAL ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* ── COLOURS ── */
+:root {
+    --orange:      #FF8C00;
+    --dark-orange: #CC6600;
+    --white:       #ffffff;
+    --light-grey:  #f5f5f5;
+    --dark:        #222222;
+    --text:        #333333;
+}
+
+/* ── NAVBAR ── */
+#mainNav {
+    background-color: var(--orange);
+}
+
+#mainNav .navbar-brand {
+    color: var(--white);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+#mainNav .nav-link {
+    color: #222222 !important;
+    font-weight: 700;
+}
+
+#mainNav .nav-link:hover {
+    color: var(--white) !important;
+}
+
+#mainNav .nav-link.active {
+    color: var(--white) !important;
+    text-decoration: underline;
+}
+
+#mainNav .navbar-toggler {
+    border-color: var(--white);
+}
+
+/* ── HERO SECTION ── */
+.hero {
+    background-color: var(--dark-orange);
+    padding: 100px 20px;
+    color: var(--white);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero .btn-primary {
+    background-color: var(--orange);
+    color: var(--white);
+    border: none;
+    font-weight: bold;
+    width: 200px;
+}
+
+.hero .btn-primary:hover {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+/* ── CARDS ── */
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: var(--dark-orange);
+    font-weight: bold;
+}
+
+.card .btn-primary {
+    background-color: var(--orange);
+    border: none;
+}
+
+.card .btn-primary:hover {
+    background-color: var(--dark-orange);
+}
+
+/* ── SECTION HEADINGS ── */
+h2 {
+    color: var(--dark-orange);
+    font-weight: bold;
+}
+
+/* ── FOOTER ── */
+footer {
+    background-color: var(--dark) !important;
+    color: var(--white);
+    padding: 30px 0;
+}
+
+footer a {
+    color: var(--orange) !important;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--white) !important;
+}
+
+/* ── BUTTONS ── */
+.btn-primary {
+    background-color: var(--orange);
+    border-color: var(--orange);
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-orange);
+    border-color: var(--dark-orange);
+}
+
+.btn-outline-primary {
+    color: var(--orange);
+    border-color: var(--orange);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--orange);
+    color: var(--white);
+}
+
+/* ── FORMS ── */
+.form-control:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.2rem 
+    rgba(255, 140, 0, 0.25);
+}
+
+/* ── LINKS ── */
+a {
+    color: var(--orange);
+}
+
+a:hover {
+    color: var(--dark-orange);
+}
+
+/* ── TABLE HEADERS ── */
+thead {
+    background-color: var(--orange);
+    color: var(--white);
+}
+
+/* ── BADGES ── */
+.badge {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+}
+
+/* ── BREADCRUMB ── */
+.breadcrumb-item a {
+    color: var(--orange);
+}
+
+/* ── STAR RATINGS ── */
+.stars {
+    color: var(--orange);
+    font-size: 1.2rem;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+
+/* ── ADMIN Site ── */
+.admin-body {
+    background-color: #fff5f5;
+}
+
+/* Navbar */
+.admin-body #mainNav {
+    background-color: #b30000 !important;
+}
+
+/* Buttons */
+.admin-body .btn-primary {
+    background-color: #cc0000 !important;
+    border-color: #cc0000 !important;
+}
+
+.admin-body .btn-primary:hover {
+    background-color: #800000 !important;
+    border-color: #800000 !important;
+}
+
+/* Headings */
+.admin-body h1,
+.admin-body h2,
+.admin-body h3 {
+    color: #b30000;
+}
+
+/* Cards */
+.admin-body .card {
+    border-left: 5px solid #cc0000;
+}
